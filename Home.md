@@ -1,1 +1,1 @@
-Welcome to the HamonEngine wiki!
+Webブラウザのように、UIとエンジンをわけたい
